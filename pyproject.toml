@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-env-checker"
+version = "0.8.4"
+description = "Lightweight Python CLI utility (801e61) for env checker with clean stdout formatting."
+authors = [{ name = "annafischer80" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
