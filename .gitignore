@@ -1,0 +1,13 @@
+# annafischer80 local ignores (801e61)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
+.coverage
+coverage.xml
